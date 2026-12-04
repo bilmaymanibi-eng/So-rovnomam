@@ -1,2 +1,2 @@
 # So'rovnomam
-Buxdu yoshlari
+Buxdu 
